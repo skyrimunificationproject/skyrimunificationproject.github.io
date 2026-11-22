@@ -156,7 +156,7 @@ Download: | Main Files - FormList Manipulator - FLM
 
 ## Fuzz's Legally Intelligible Core Kit
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/181603) | Version: `1.8.1` | Author: `Fuzzlesz` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/181603) | Version: `1.8.2` | Author: `Fuzzlesz` | ![Core]
 Download: | Main Files - FLICK NG
 
 ## Infinity UI
@@ -251,7 +251,7 @@ Download: | Main Files - PAPER
 
 ## PGLite
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/195287) | Version: `2.4.0` | Author: `hakasapl` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/195287) | Version: `2.4.1` | Author: `hakasapl` | ![Core]
 Download: | Main Files - PGLite
 
 ## powerofthree's Papyrus Extender
@@ -376,9 +376,14 @@ Download: | Main Files - Auto Name Enchantments
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/122915) | Version: `1.2.0` | Author: `Quantumyilmaz` | ![Core]
 Download: | Main Files - Auto Resolution
 
+## Auto Skeleton Patch - Universal Behaviour Runtime
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/176724) | Version: `1.0.4` | Author: `Monitor221hz` | ![Core]
+Download: | Main Files - Skeleton Auto Patch
+
 ## Baked Goods - Skyrim Engine Fixes
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/197744) | Version: `1.5` | AUthor: `ItzIvy` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/197744) | Version: `1.7` | AUthor: `ItzIvy` | ![Core]
 Download: | Main Files - Baked Goods
 
 ## Barter Limit Fix
@@ -491,6 +496,11 @@ Download: | Main Files - Death Idle Fix - Latest Version
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/136456) | Version: `4.0.2` | Author: `Sp0derm0n` | ![Core]
 Download: | Main Files - Debug Menu
 
+## Decal Depth Fix
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/198582) | Version: `1.0.4` | Author: `TwistedModding` | ![Core]
+Download: | Main Files - Decal Depth Fix
+
 ## Dialogue History
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/114238) | Version: `2.5.0` | Author: `powerofthree` | ![Core]
@@ -537,11 +547,6 @@ Download: | Main Files - Dual Wield Poisoning
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/186346) | Version: `1.0.4` | Author: `Seb263` | ![Core]
 Download: | Main Files - Dynamic Armor Physics - Latest Version
-
-## Dynamic Collision Adjustment
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/76783) | Version: `1.1.1` | Author: `Ershin` | ![Core]
-Download: | Main Files - Dynamic Collision Adjustment
 
 ## Dynamic Lowered Hoods
 
@@ -705,7 +710,7 @@ Download: | Main Files - Alpha Blood Blending Bug (NG) - Latest Version
 
 ## Glow Be Gone Redone - NG
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/171248) | Version: `1.6` | Author: `ItzIvy` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/171248) | Version: `1.6.1` | Author: `ItzIvy` | ![Core]
 Download: | Main Files - Glow Be Gone Redone - NG
 
 ## Helmet Toggle 2
@@ -916,7 +921,7 @@ Download: | Main Files - No Furniture Camera
 
 ## No Grass In Objects
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/42161) | Version: `2.0.3` | Author: `meh321` | ![Core] |
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/42161) | Version: `2.1.2` | Author: `meh321 DwemerEngineer alandtse` | ![Core] |
 Download: | Main Files - NGIO - NG (2.0.0)
 | Optional Files - Grass Generation MO2 Plugin v3.2
 
@@ -986,7 +991,7 @@ Download: | Main Files - Perfectly Valid Wards
 
 ## Persistent Favorites
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/118174) | Version: `1.0.7` | Author: `Quantumyilmaz` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/118174) | Version: `1.0.8` | Author: `Quantumyilmaz` | ![Core]
 Download: | Main Files - Persistent Favorites
 
 ## Photo Mode
@@ -1012,7 +1017,7 @@ Download: | Main Files - Power Attack Key NG
 
 ## powerofthree's Tweaks
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/51073) | Version: `1.17.1` | Author: `powerofthree` | ![Core] |
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/51073) | Version: `1.18.0` | Author: `powerofthree` | ![Core] |
 Download: | Main Files - powerofthree's Tweaks SE
 
 ![FOMOD]
@@ -1152,6 +1157,11 @@ DLL:
    * SSE/AE v1.6.1170 ("Anniversary/Special Edition")
 ~~~
 
+## Skyrim Runtime Extended
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/197769) | Version: `1.0.44` | Author: `TwistedModding` | ![Core]
+Download: | Main Files - Skyrim Runtime Extender
+
 ## Skyrim Souls RE - Unpaused Menus
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/27859) | Version: `3.2.0` | Author: `Vermunds` | ![Core]
@@ -1276,6 +1286,11 @@ Patches:
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/110508) | Version: `1.0.4` | Author: `Maxsu and SkyHorizon` | ![Core] |
 Download: | Main Files - Stagger Effect Fix
 
+## Standing Stealth
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/193088) | Version: `1.0.0` | Author: `Seb263` | ![Core]
+Download: | Main Files - Standing STealth - Latest Version
+
 ## Stay At The System Page NG
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/76927) | Version: `1.7` | Author: `Ryan - VersuchDrei` | ![Core] |
@@ -1332,6 +1347,17 @@ Download: | Main Files - Use or Take SKSE
 DLL:
    * SSE/AE v1.6.1170 ("Anniversary/Special Edition")
 ~~~
+
+## Variadic Collision Dynamics
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/183892) | Version: `1.4.4` | Author: `legendman2009` | ![Core]
+Download: | Main Files - Variadic Collision Dynamics
+| Update Files - Variadic Collision Dynamics - Precision Patch
+
+## Variadic Collision Dynamics - Resources
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/184110) | Version: `1.1.1` | Author: `legendman2009` | ![Core]
+Download: | Main Files - Variadic Collision Dynamics - Resources
 
 ## Water Collision Crash Fix NG
 
@@ -1447,8 +1473,13 @@ Download: | Main Files - Flowers and plants mesh fix SE
 
 ## Hammering Animation and Sound Fixes
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/142807) | Version: `1.0` | Author: `Exalderan` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/142807) | Version: `1.0` | Author: `Exalderan` | ![Core] ![Pandora]
 Download: | Main Files - Hammer Animation and Sound Fixes NEMESI or PANDORA
+
+![PostInstall]
+~~~
+Rerun Pandora after installing or updating this mod.
+~~~
 
 ## Hearthfire BYOH Mesh Fixes
 
@@ -1500,8 +1531,6 @@ Download: | Main Files - Particle Patch
 
 ![FOMOD]
 ~~~
-Shader:
-   * ENBSeries
 Installation Type:
    * BSA
 Plugin Name:
@@ -1513,8 +1542,6 @@ Fake Light Glow:
 Remove Fake Glow:
    * Remove Candle Glow
    * Remove Yellow Glow
-Magic Hand FX Lights:
-   * Particle Light
 Custom Textures
    * Yes
 ~~~
@@ -1863,6 +1890,12 @@ Pack the mod with CAO.
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/178568) | Version: `0.1` | Author: `wSkeever` | ![Core]
 Download: | Main Files - Angi'S Camp Archery Targets
 
+![FOMOD]
+~~~
+Collision:
+   * Accurate collision (harder)
+~~~
+
 ## Angi Uses Unique Practice Arrows
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/178781) | Version: `0.1` | Author: `wSkeever` | ![Core]
@@ -1993,7 +2026,7 @@ Relaxed Khajiits:
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/86659) | Version: `2.0` | Author: `lilebonymace` | ![Core]
 Download: | Main Files - Safer Spikes
 
-## Sanctified Stolen Goodds
+## Sanctified Stolen Goods
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/128597) | Version: `1.0.6` | Author: `Shazdeh2` | ![Core]
 Download: | Main Files - Sanctified Stolen Goods
@@ -2119,7 +2152,7 @@ Download: | Main Files - RaceMenu Anniversary Edition v0-4-20-0
 
 ## Racemenu Enhancer
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/182536) | Version: `2.3.0` | Author: `Fuzzlesz` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/182536) | Version: `2.3.1` | Author: `Fuzzlesz` | ![Core]
 Download: | Main Files - Racemenu Enhancer NG
 
 ## RaceMenu OverlayFix and Various Mod Fixes
@@ -2146,7 +2179,7 @@ Select Plugin Type:
 
 ## SmoothCam - Vanilla Enhanced 2
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/82481) | Version: `1.9` | Author: `michaelfoushee` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/82481) | Version: `1.0` | Author: `michaelfoushee` | ![Core]
 Download: | Main Files - SmoothCam Vanilla Enhanced 2
 
 
@@ -2382,7 +2415,7 @@ Download: | Main Files - Show NPC Disposition Relationship Rank
 
 ## Show Player In Inventory
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/178689) | Version: `3.0.4` | Author: `ItzIvy` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/178689) | Version: `3.0.5` | Author: `ItzIvy` | ![Core]
 Download: | Main Files - Show Player In Inventory
 
 ## Skyrim SE Skill Interface Re-Texture
@@ -2415,7 +2448,7 @@ Download: | Main Files - Starlit Lakes Loading Screens - SSE
 
 ## The Dragonborn's Bestiary
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/123521) | Version: `1.5.2` | Author: `JPSteel2` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/123521) | Version: `1.6` | Author: `JPSteel2` | ![Core]
 Download: | Main Files - The Dragonborn's Bestiary
 
 ## The Dragonborn's Bestiary - Lively's Alchemy Addon
@@ -2426,7 +2459,8 @@ Download: | Main Files - The Dragonborn's Bestiary - Lively's Alchemy Addon
 ## The Dragonborn's Bestiary - Patches
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/123521) | Version: `1.0` | Author: `JPSteel2` | ![Core]
-Download: | Optional Files - Falmer Overhaul Add-On
+Download: | Optional Files - Bruma Add-On
+| Optional Files - Falmer Overhaul Add-On
 
 ## The Dragonborn's Fishiary - Bestiary Addon
 
@@ -2438,7 +2472,6 @@ Download: | Main Files - The Dragonborn's Fishiary
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/143275) | Version: `1.2.1` | Author: `JPSteel2` | ![Core]
 Download: | Main Files - A. Tween Menu Overhaul - Classic
 | Optional Files - Custom Skills Menu Add-On
-| Optional Files - The Dragonborn's Bestiary Add-On
 
 ## Virtual Keyboard
 
@@ -2480,8 +2513,8 @@ Delete ControlMap_Custom.txt.  If this is in a mod, it causes conflicts with the
 
 ## moreHUD
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/12688) | Version: `5.4.7.0` | Author: `Ahzaab` | ![Core] |
-Download: | Main Files - moreHUD Light Master - SE and AE
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/12688) | Version: `5.4.5.0` | Author: `Ahzaab` | ![Core] |
+Download: | Old Files - moreHUD Light Master - SE and AE (5.4.5.0)
 
 ## moreHUD - Inventory Edition
 
@@ -2608,11 +2641,6 @@ Download: | Main Files - Detection Meter-v1.11
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/77350) | Version: `1.11AE` | Author: `Badee` | ![Core]
 Download: | Main Files - Detection Meter AE Support
 
-## Knotwork
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/128235) | Version: `2.1.2` | Author: `Jelidity` | ![Core]
-Download: | Main Files - Knotwork
-| Optional Files - Knotwork 1.6 DLL
 
 ## Oblivion Interaction Icons
 
@@ -2632,18 +2660,6 @@ Themes:
    * None
 Misc:
    * None
-   
-Options - Color Schemes [DSD]
-   * Warm (For DDDM)
-Options - Tweaks:
-   * Emptificator (TM)
-Non-DSD Patches:
-   * None
-Immersive Prompts:
-   * None
-Font Info:
-   * Alright, I read it.
-   * Patching Instructions
 ~~~
 
 ## Legendary Map
@@ -2691,10 +2707,21 @@ Download: | Main Files - Quest Journal Overhaul More Mod Support
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/141837) | Version: `1.1` | Author: `kuroishitam` | ![Core]
 Download: | Main Files - Quest Journal Overhaul - Unofficial Mods Support
 
-## Knotwork - Quest Journal Overhaul Patch
+## Knotwork
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/128235) | Version: `2.1.0` | Author: `Jelidity` | ![Core]
-Download: | Optional Files - Knotwork - Quest Journal Overhaul Patch
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/128235) | Version: `2.2.0` | Author: `Jelidity` | ![Core]
+Download: | Main Files - Knotwork
+
+![FOMOD]
+~~~
+DLL Options:
+   * 1.6.1130+ (Latest GOG)
+Dark Brotherhood Options:
+   * None
+Patches:
+   * Beyond Skyrim
+   * Quest Journal Overhaul
+~~~
 
 ## Status Indicator Framework - Floating Icons
 
@@ -2791,12 +2818,11 @@ General Patches:
    * 2. CoMAP
    * 3. Experience Patch
    * 4. ImGUI Icons Patch
-   * 5. Oblivion Interaction Icons Patch
-   * 6. Scribes of Skyrim Patch
-   * 7. STB Active Effects
-   * 8. STB Widgets
-   * 9. TrueHUD Patch
-   * 12. Flick Patch
+   * 5. Scribes of Skyrim Patch
+   * 6. STB Active Effects
+   * 7. STB Widgets
+   * 8. TrueHUD Patch
+   * 11. Flick Patch
 Dialogue:
    * 1. Skip/Default
 Oblivion Interaction Icons:
@@ -3040,6 +3066,12 @@ Wheeler:
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/176230) | Version: `1.0.3` | Author: `Nithog` | ![Core] 
 Download: | Optional Files - Vel'dun Racemenu DIP
 
+![FOMOD]
+~~~
+Automated Patch:
+   * None
+~~~
+
 ![PostInstall]
 ~~~
 This will be applied using Dynamic Interface Patcher in Final Steps.
@@ -3063,7 +3095,7 @@ Patches:
 
 ## Flat World Map Framework
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/29932) | Version: `1.9.991` | Author: `Caites` | ![Core] ![ESL-C]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/29932) | Version: `1.9.992` | Author: `Caites` | ![Core] ![ESL-C]
 Download: | Main Files - Flat World Map Framework FOMOD Lite
 
 ![FOMOD]
@@ -3149,7 +3181,7 @@ The esp is merged into SUP Conflict Resolution.
 
 ## Duncan's Paper Maps for FWMF
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/55025) | Version: `1.8.2` | Author: `Caites` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/55025) | Version: `1.8.4` | Author: `Caites` | ![Core]
 Download: | Main Files - Duncan's Paper Maps for FWMF
 
 ![FOMOD]
@@ -3205,15 +3237,10 @@ Download: | Main Files - Skuldafn Paper Map for FWMF by Limon
 The esp is merged into SUP Conflict Resolution.
 ~~~
 
-## Solstheim Map for FWMF
+## Solstheim Paper Map for MWMF
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/121964) | Version: `1.2` | Author: `AlimAge` | ![Core]
-Download: | Main Files - SA Solstheim map FWMF
-
-## Solstheim Fantasy Paper Map for MWMF
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/135163) | Version: `1.0` | AUthor: `Almalesbian` | ![Core]
-Download: | Main FIles - Solstheim Fantasy Paper Map for FWMF
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/199922) | Version: `1.0` | AUthor: `VirHonoratus` | ![Core]
+Download: | Main Files - Solstheim Paper Map Morrowind (Recommended)
 
 ## Soul Cairn Paper Map for FWMF
 
@@ -3954,7 +3981,6 @@ Patches:
    * Keeper Carcette Survives (note: if not using merged, will not be correct for compacted Carcette)
    * Legacy of the Dragonborn (if installing Adventures)
    * Lux Orbis
-   * Solitude and Temple Frescoes 2019
    * Vigilant
    
 Solitude and Temple Frescoes 2019:
@@ -4014,8 +4040,8 @@ Download: | Main Files - Western Watchtower Doesn't Start Broken
 
 ## EasierRider's Dungeon Pack
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/2218) | Version: `1.5` | Author: `EasierRider` | ![Core] ![QAC] ![ESM]
-Download: | Main Files - EasierRider's Dungeon Pack SSE v1.5
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/2218) | Version: `1.6.2` | Author: `EasierRider` | ![Core] 
+Download: | Main Files - EasierRider's Dungeon Pack SSE v1.6
 
 ## Lost Passages - New Dungeons for Skyrim
 
@@ -4039,7 +4065,7 @@ Pack the mod with CAO.
 
 ## Outlaws Refuges - Base Object Swapper
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/96340) | Version: `1.2` | Author: `Mirax` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/96340) | Version: `1.3` | Author: `Mirax` | ![Core]
 Download: | Main Files - Dynamic Things - Outlaw refuges
 
 ## Outlaws Refuges - Dynamic Progression Patch
@@ -4693,7 +4719,7 @@ Download: | Optional Files - Delay Bleak Falls Barrow - Voiced
 
 ## Delayed Burial Plus Plus - A Dark Brotherhood Quest Overhaul
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/189592) | Version: `1.12` | Author: `Flowrifto` | ![Core] ![CAO]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/189592) | Version: `1.13.1` | Author: `Flowrifto` | ![Core] ![CAO]
 Download: | Main Files - Delayed Burial Plus Plus
 
 ![PostInstall]
@@ -4857,6 +4883,12 @@ Download: | Main Files - Keeper Carcette Survives SSE 1.1
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/190365) | Version: `1.02.1` | Author: `Flowrifto` | ![Core]
 Download: | Main Files - Mind of Madness Plus Plus
 
+![FOMOD]
+~~~
+Patches:
+   * Wintersun
+~~~
+
 ## Miscellaneous Plus Plus
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/188168) | Version: `1.07` | Author: `Flowrifto` | ![Core]
@@ -4891,6 +4923,12 @@ Download: | Main Files - Promises To Keep Plus Plus ESL
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/194858) | Version: `1.04.1` | Author: `Flowrifto` | ![Core]
 Download: | Main Files - Say No To Werewolf ESL
 
+![FOMOD]
+~~~
+Patches:
+   * None to all
+~~~
+
 ## Skyrim Cut Content Restoration
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/90744) | Version: `2.4.4` | Author: `RoastGorilla439` | ![Core] ![ESM]
@@ -4901,6 +4939,12 @@ Download: | Main Files - Skyrim Cut Content Restoration v2.4.4
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/163710) | Version: `2.0.2` | Author: `spdude` | ![Core] ![CAO]
 Download: | Main Files - Skyrim Revoiced
 
+![FOMOD]
+~~~
+Skyrim Revoiced:
+   * I do not use Skypatcher
+~~~
+
 ![PostInstall]
 ~~~
 Pack the mod with CAO.
@@ -4910,6 +4954,12 @@ Pack the mod with CAO.
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/163710) | Version: `2.0.2` | Author: `spdude` | ![Core] ![CAO] ![Merged]
 Download: | Main Files - Skyrim Revoiced
+
+![FOMOD]
+~~~
+Skyrim Revoiced:
+   * I do not use Skypatcher
+~~~
 
 ![MergedLg]
 ~~~
@@ -5129,7 +5179,7 @@ Patches:
 
 ## The Heart of Dibella - Quest Expansion
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/94863) | Version: `1.09` | Author: `JaySerpa` | ![Core] ![CAO]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/94863) | Version: `1.11` | Author: `JaySerpa` | ![Core] ![CAO]
 Download: | Main Files - The Heart of Dibella - Quest Expansion
 
 ![PostInstall]
@@ -5398,19 +5448,21 @@ Download: | Main Files - Missives are in Skyrim - Main Patch
 
 ## Missives - Blacklist Expanded - FLM
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/156505) | Version: `1.3.0` | Author: `jambombs24` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/156505) | Version: `1.4.0` | Author: `jambombs24` | ![Core]
 Download: | Main Files - Missives Blacklist Expanded
 
 ![FOMOD]
 ~~~
-AIO:
-   * All Lists
+Main:
+   * Shattered
+Addons:
+   * CFTO
 ~~~
 
 
 ## Missives - Boards Redone
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/182703) | Version: `1.2.4` | Author: `SassiestAssassin` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/182703) | Version: `1.2.6` | Author: `SassiestAssassin` | ![Core]
 Download: | Main Files - Missives Boards Redone
 | Optional Files - MBR - Solstheim Addon
 | Optional Files - MBR - TGCoW Patch
@@ -5628,8 +5680,8 @@ Pack the mod with CAO.
 
 ## Heavy Armory - New Weapons
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/6308) | Version: `6.3` | Author: `PrivateEye` | ![Core] |
-Download: | Main Files - Heavy Armory FOMOD Installer V6.2.4
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/6308) | Version: `6.4.2` | Author: `PrivateEye` | ![Core] |
+Download: | Main Files - Heavy Armory FOMOD Installer V6.4
 
 ![FOMOD]
 ~~~
@@ -5638,7 +5690,7 @@ Meshes:
 OAR Folders:
    * Full install
 Core Patches: (select only)
-   * WACCF
+   * WACCF with CCOR
    * AOS
    * ISC
 CC: Fishing:
@@ -5808,7 +5860,7 @@ Download: | Main Files - Wilderness Witch CBBE 3BA Bodyslide
 
 ## DynDOLOD Resources
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/52897) | Version: `Alpha-59` | Author: `Sheson` | ![Visuals] |
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/52897) | Version: `Alpha-60` | Author: `Sheson` | ![Visuals] |
 Download: | Main Files - DynDOLOD Resources SE 3.00
 
 ![FOMOD]
@@ -6528,6 +6580,12 @@ Improved Normal Map - 2K or 4K?
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/196600) | Version: `0.1.5` | Author: `wSkeever` | ![Visuals]
 Download: | Main Files - Whiterun Basement Tiling Fix
 
+![FOMOD]
+~~~
+Option:
+   * Base Object Swapper version
+~~~
+
 ## Whiterun Railings SMIMed
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/168840) | Version: `1.0` | Author: `HalfbitShirlock` | ![Visuals]
@@ -6738,13 +6796,13 @@ Download: | Main Files - Atronach Forge Offering Box
 
 ## Daedric Shrines - All in One
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/78772) | Version: `1.02` | Author: `Mandragorasprouts` | ![Core] ![Visuals] ![ESM]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/78772) | Version: `1.02` | Author: `Mandragorasprouts` | ![Core] ![Visuals] 
 Download: | Main Files - Daedric Shrines 4 k
 | Optional Files - Wintersun patch
 
 ## Daedric Shrines - All in One - My Patches by Xtudo
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/78809) | Version: `4.3 / 5.7` | Author: `Xtudo` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/78809) | Version: `4.3 / 5.7` | Author: `Xtudo` | ![Core] ![ESM]
 Download: | Main Files - Daedric Shrines AIO by Xtudo - FIXES
 | Main Files - Daedric Shrines AIO by Xtudo - WINTERSUN Fixes
 
@@ -6753,7 +6811,6 @@ Download: | Main Files - Daedric Shrines AIO by Xtudo - FIXES
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/80679) | Version: `1.0` | Author: `Mandragorasprouts` | ![Core] ![Visuals]
 Download: | Main Files - Shine of Jyggalag 4k
-| Optional Files - Patch for Wintersun
 
 ## Daedric Shrines - Jyggalag - My Patches by Xtudo
 
@@ -9540,28 +9597,28 @@ Download: | Main Files - Staves AIO 2K
 
 ![FOMOD]
 ~~~
-LotdOrVanilla
-   * Default
-DragonPriestStaffBase
+- LotdOrVanilla
+   * Lotd
+- DragonPriestStaffBase
    * WithGemsOp2
-StaffEnchanter
+- StaffEnchanter
    * Enchanted + gems
-AlterationStaffOptions - MagelightStaff
+- AlterationStaffOptions - MagelightStaff
    * Option1
-StaffOfMagnusOptions
+- StaffOfMagnusOptions
    * BlueCrystal
-Patches
-   * OliviaStaff
-CC
+- Patches
    * None
-Extras
+- CC
+   * None
+- Extras
    * None
 ~~~
 
 ![PostInstall]
 ~~~
-Delete textures/PraedythXVI/ingredients/.
-Delete Praedy'sStavesAIO-3DNPCPatch.esp. (merged into SUP CR)
+Delete Praedy's StavesAIOLotd.esp.
+Delete textures/praedythxvi/ingredients/.
 ~~~
 
 ## Remiros' Dawnbreaker HD
@@ -10882,7 +10939,7 @@ iNeed:
 
 ## Natural Waterfalls
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/87261) | Version: `3.8` | Author: `clofas and ToosTruus` | ![Core] ![Visuals] ![Merged]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/87261) | Version: `3.9` | Author: `clofas and ToosTruus` | ![Core] ![Visuals] ![Merged]
 Download: | Main Files - Natural Waterfalls
 
 ![FOMOD]
@@ -11424,6 +11481,11 @@ Download: | Optional Files - Lucien - Creation Club - Rare Curios Patch
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/20035) | Version: `1.6.3` | Author: `Joseph Russell` | ![Core] |
 Download: | Optional Files - Lucien - Creation Club - Saints and Seducers Patch
 
+## Lucien - Moon and Star Patch
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/20035) | Version: `1.6.3` | Author: `Joseph Russell` | ![Core] 
+Download: | Optional Files - Lucien - Moon and Star Patch
+
 ## Redcap the Riekling
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/73441) | Version: `1.4.20` | Author: `PixieBomb` | ![Core] ![ESM]
@@ -11753,7 +11815,7 @@ Use CAO to downscale the loose textures to 2k compressed.
 
 ## Financebros - Thieves Guild NPC Replacers
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/197547) | Version: `1.0` | Author: `AnnAccident` | ![Core] ![Visuals]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/197547) | Version: `1.0.1` | Author: `AnnAccident` | ![Core] ![Visuals]
 Download: | Main Files - Financebros - Thieves Guild NPC Replacers
 
 ![FOMOD]
@@ -12128,7 +12190,7 @@ Pack the mod with CAO.
 
 ## The Younglings - High Poly - RS Children - Patches
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/179853) | Version: `2.11` | Author: `monkeyangie` | ![Core] ![Visuals]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/179853) | Version: `2.13` | Author: `monkeyangie` | ![Core] ![Visuals]
 Download: | Main Files - The Younglings - Patches
 
 ![FOMOD]
@@ -12878,33 +12940,10 @@ Download: | Main Files - Ziovendian Bodypaints - Female and Male (CBBE)
 
 # 55. Animation - Framework
 
+## Pandora Behaviour Engine Plus
 
-
-## Project New Reign - Nemesis 
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/60033) | Version: `0.84Beta` | Author: `Shikyo Kira` | ![Core] |
-Download: | Main Files - Nemesis Unlimited Behavior Engine
-
-![PostInstall]
-~~~
-Add Nemesis Unlimited Behavior Engine to MO2 as an executable.
-~~~
-
-## Project New Reign - Nemesis - PCEA
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/31667) | Version: `0.8b` | Author: `Shikyo Kira` | ![Core] ![ESL-C]
-Download: | Main Files - Nemesis PCEA Main
-
-## Project New Reign - Nemesis - Creature Behavior Compatibility
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/45966) | Version: `1.4` | Author: `NickaNak` | ![Core] |
-Download: | Main Files - Nemesis Creature Behaivour Compatiblity
-
-![FOMOD]
-~~~
-Optional:
-   * None
-~~~
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/133232) | Version: `5.0.0-beta` | Author: `Monitor221hz` | ![Core]
+Download: | Optional Files - Pandora Behaviour Engine Preview
 
 ## Animation Motion Revolution 
 
@@ -12945,12 +12984,13 @@ Options:
 
 ## HorsePower - Modernized Horse Riding (Total Riding Overhaul)
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/169335) | Version: `1.2.0` | Author: `tsptds` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/169335) | Version: `1.3.2` | Author: `tsptds` | ![Core] ![Pandora]
 Download: | Main Files - Horsepower -  Modernize Horse Riding
+| Main Files - Horsepower - Pandora Cache
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Next-Gen Decapitations
@@ -12970,12 +13010,13 @@ Download: | Main Files - Broken Feathers - Latest Version
 
 ## SkyParkour v3 - Parkour Framework
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/132292) | Version: `3.6.7` | Author: `tsptds` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/132292) | Version: `3.6.8` | Author: `tsptds` | ![Core] ![Pandora]
 Download: | Main Files - SkyParkour V3 - Parkour Framework
+| Main Files - Pandora Animation Cache
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Smooth Arrow Trails and Fixes
@@ -12985,22 +13026,23 @@ Download: | Main Files - Smooth Arrow Trails NG - Latest Version
 
 ## Swimming Extensions - Swimming Overhaul (Svimex)
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/189821) | Version: `1.1.3` | Author: `tsptds` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/189821) | Version: `1.1.3` | Author: `tsptds` | ![Core] ![Pandora]
 Download: | Main Files - Swimming Extensions (Svimex) Swimming Overhaul
+| Main Files - Svimex Pandora Cache
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## True Directional Movement 
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/51614) | Version: `2.3.1` | Author: `Ersh` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/51614) | Version: `2.3.1` | Author: `Ersh` | ![Core] ![Pandora]
 Download: | Main Files - True Directional Movement
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## True Directional Movement - Tail Animation Fix
@@ -13013,14 +13055,14 @@ Download: | Main Files - TDM - Tail Behavior Fix
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/51507) | Version: `1.3c` | Author: `Verolevi` | ![Core] |
 Download: | Main Files - Conditional Armor Type Animations
 
-## Offset Movement Animation - Nemesis
+## Offset Movement Animation
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/110408) | Version: `1.2` | Author: `GiraPomba` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/110408) | Version: `1.2` | Author: `GiraPomba` | ![Core] ![Pandora]
 Download: | Main Files - Offset Movement Animation
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Sonders Keyword Distribution Resources
@@ -13033,32 +13075,32 @@ Download: | Main Files - Sonders Keyword Distribution Resources
 
 ## 1st Person Equip Pitch Fix
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/191571) | Version: `1.0` | Author: `COACHWICKWACK` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/191571) | Version: `1.0` | Author: `COACHWICKWACK` | ![Core] ![Pandora]
 Download: | Main Files - First Person Equip Pitch Fix
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## 1st Person Motion Sickness Remover
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/179039) | Version: `3.0` | Author: `COACHWICKWACK` | ![Core] ![Nemesis] ![Optional]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/179039) | Version: `3.0` | Author: `COACHWICKWACK` | ![Core] ![Pandora] ![Optional]
 Download: | Main Files - Main Files - Regular Attacks
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## 1st Person Vertical Aim Fix
 
-[!mod]](https://www.nexusmods.com/skyrimspecialedition/mods/179043) | Version: `1.0` | Author: `COACHWICKWACK` | ![Core] ![Nemesis]
+[!mod]](https://www.nexusmods.com/skyrimspecialedition/mods/179043) | Version: `1.0` | Author: `COACHWICKWACK` | ![Core] ![Pandora]
 Download: | Main Files - 1st Person Vertical Aim Fix
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Animated Objects Overhauled
@@ -13081,17 +13123,22 @@ Self-Targeting Staff Animation Fix
 
 ## Assorted Behavior Fixes
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/167000) | Version: `3.4` | Author: `COACHWICKWACK` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/167000) | Version: `3.4` | Author: `COACHWICKWACK` | ![Core] ![Pandora]
 Download: | Main Files - Assorted Behavior Fixes
+
+![PostInstall]
+~~~
+Rerun Pandora after installing or updating this mod.
+~~~
 
 ## Barstool Exit Animation Fix
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/144556) | Version: `1.00` | AUthor: `Exalderan` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/144556) | Version: `1.00` | AUthor: `Exalderan` | ![Core] ![Pandora]
 Download: | Main Files - Barstool Exit Animation Fix
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Bow Animation Fix
@@ -13158,7 +13205,7 @@ Note: This is an optional override of the above config.  You can disable it if y
 
 ## Disable Turn Animation
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/78106) | Version: `3.1` | Author: `Smooth` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/78106) | Version: `3.3.0` | Author: `Smooth` | ![Core]
 Download: | Main Files - Disable Turn Animation NG
 
 ## Dragon Random Stagger Animation
@@ -13183,12 +13230,12 @@ Download: | Main Files - EVG CLAMBER - Slope Animations 1.0
 
 ## First Person Animation Teleport Bug Fix
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/92795) | Version: `1.0` | Author: `Monitor221hz` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/92795) | Version: `1.0` | Author: `Monitor221hz` | ![Core] ![Pandora]
 Download: | Main Files - 1st Person Interact Animation Teleport Bug Fix
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Flute Animation Fix
@@ -13342,12 +13389,12 @@ Download: | Main Files - SigmaJelly - Katana
 
 ## Slow Sprint Bug Fix
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/57245) | Version: `1.0` | Author: `distar66` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/57245) | Version: `1.0` | Author: `distar66` | ![Core] ![Pandora]
 Download: | Main Files - Slow Sprint Bug Fix
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Smooth Random Blocking Animation
@@ -13378,12 +13425,12 @@ Animation Condition:
 
 ## USSEP Behaviour Patch
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/139572) | Version: `1.1` | Author: `Blackread` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/139572) | Version: `1.1` | Author: `Blackread` | ![Core] ![Pandora]
 Download: | Main Files - USSEP Behavior Patch
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## UNDERDOG - Death Animations OAR
@@ -13405,7 +13452,7 @@ Download: | Main Files - Unique Animations Reworked
 
 ## Unlocked 1st Person Combat
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/164095) | Version: `1.3` | Author: `COACHWICKWACK` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/164095) | Version: `1.3` | Author: `COACHWICKWACK` | ![Core] ![Pandora]
 Download: | Main Files - Unlocked 1st Person Combat
 
 ![FOMOD]
@@ -13418,22 +13465,22 @@ Slowdown Plugin + Script:
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Vanilla Attack Annotation Fix
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/123805) | Version: `0.61` | Author: `Xing` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/123805) | Version: `0.61` | Author: `Xing` | ![Core] ![Pandora]
 Download: | Main Files - Vanilla Attack Annotation Fix
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Weapon Styles - Draw-Sheathe Animations for IED
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/85085) | Version: `3.0.1` | Author: `GiraPomba` | ![Visuals] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/85085) | Version: `3.0.1` | Author: `GiraPomba` | ![Visuals] ![Pandora]
 Download: | Main Files - Weapon Styles for IED
 
 ![FOMOD]
@@ -13448,17 +13495,17 @@ Optional Files:
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Weapon Switch Animations Complete
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/154132) | Version: `1.1` | Author: `RavenKZP` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/154132) | Version: `1.1` | Author: `RavenKZP` | ![Core] ![Pandora]
 Download: | Main Files -  Weapon Switch Animations Complete
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Weapon Switch Animation Fix
@@ -13902,12 +13949,12 @@ Download: | Main Files - Male Player Animations (OAR)
 
 ## New Creature Animation - Dwarven Centurion
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/137900) | Version: `1.522` | Author: `TongDing` | ![Visuals] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/137900) | Version: `1.522` | Author: `TongDing` | ![Visuals] ![Pandora]
 Download: | Main Files - Centurion OAR
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## New Creature Animation - Falmer
@@ -13937,7 +13984,7 @@ Download: | Main Files - idlepray.hkx replacer for females (OAR)
 
 ## NPC Animation Remix
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/63471) | Version: `2.4.2` | Author: `CHIMgarden` | ![Visuals]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/63471) | Version: `2.5.2` | Author: `CHIMgarden` | ![Visuals]
 Download: | Main Files - NPC Animation Remix (OAR) - main archive
 
 ## Organic Player Animations
@@ -14040,12 +14087,12 @@ Delete *.esp.
 
 ## Draugr Dagger Animation Fix
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/161587) | Version: `1.0` | Author: `Xingda666` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/161587) | Version: `1.0` | Author: `Xingda666` | ![Core] ![Pandora]
 Download: | Main Files - Draugr Dagger Animation Fix - Behavior Engine Ver
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Simple Dual Sheath - XPMSSE - Rotation Fix
@@ -14080,6 +14127,7 @@ Vampire Lord Overhaul:
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/63733) | Version: `1.09` | Author: `jayserpa` | ![Core] ![CAO]
 Download: | Main Files - Bandit Lines Expansion
+| Optional Files - Dark Elf Voices For Bandits
 
 ![PostInstall]
 ~~~
@@ -14674,12 +14722,22 @@ Compatibility:
 
 ## Precision - NPC Combat Fix
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/169711) | Version: `1.0.8` | Author: `JerryYOJ` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/169711) | Version: `1.0.8` | Author: `JerryYOJ` | ![Core] ![Pandora]
 Download: | Main Files - Precision - NPC Combat Fix
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
+~~~
+
+## Precision - Attack Collision Fixes
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/177313) | Version: `1.18` | Author: `AugustGal` | ![Core] ![Pandora]
+DOwnload: | Main Files - Precision - Attack Collision Fixes
+
+![PostInstall]
+~~~
+Rerun Pandora after installing or updating this mod.
 ~~~
 
 ## Accuracy (Localized Combat Damage)
@@ -14719,7 +14777,7 @@ Download: | Optional Files - TK Dodge for RE
 
 ## TK Dodge RE
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/56956) | Version: `0.55-rc3` | Author: `maxsu2017` | ![Core] ![Nemesis]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/56956) | Version: `0.55-rc3` | Author: `maxsu2017` | ![Core] ![Pandora]
 Download: | Main Files - TK Dodge RE-v0.55-rc3
 
 ![FOMOD]
@@ -14727,12 +14785,14 @@ Download: | Main Files - TK Dodge RE-v0.55-rc3
 Option Patch:
    * None
 Behavior Edits for dodge only:
-   * None
+   * TK dodge standalone
 ~~~
 
 ![PostInstall]
 ~~~
-Rerun Nemesis after installing or updating this mod.
+Rerun Pandora after installing or updating this mod.
+
+Select 'TK Dodge Standalone' in Pandora, not 'TK Dodge RE / Ultimate Combat'.
 ~~~
 
 ## TK Dodge RE - Distance Adjustment
@@ -14744,6 +14804,11 @@ Download: | Main Files - TK Dodge - Distance Adjustment
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/115408) | Version: `1.1.0` | Author: `moshikle` | ![Core]
 Download: | Main Files - TK Dodge NG
+
+## TK Dodge Animation Pandora Patch
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/111788) | Version: `0.1` | Author: `Xingda666` | ![Core]
+Download: | Main Files - TK Dodge Animation Pandora Patch
 
 ## Valhalla Combat
 
@@ -14899,7 +14964,7 @@ Download: | Main Files - Natura
 
 ## NPC Spell Variance - Spell Variety AI
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/132097) | Version: `2.7.5` | Author: `LeoneKingzz` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/132097) | Version: `2.7.7` | Author: `LeoneKingzz` | ![Core]
 Download: | Main Files - NPC Spell Variance
 
 ## NPC Spell Variance - Spell Variety AI - KID - Vanilla Spells
@@ -15466,7 +15531,7 @@ Download: | Optional Files - Wintersun 2k BSA
 
 ## CBBE 3BA Vanilla Outfits Redone
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/109194) | Version: `6.0.3` | Author: `brokkamuky` | ![Core] ![Merged]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/109194) | Version: `6.0.4` | Author: `brokkamuky` | ![Core] ![Merged]
 Download: | Main Files - CBBE 3BA Vanilla Outfits Redone
 
 ![FOMOD]
@@ -15483,14 +15548,13 @@ Patches for record conflicts:
    * ISC
 Mesh Replacers:
    * Xavbio's Retextures
+   * Stalhrim Refrozen
 Dragon Priests Retexture:
    * Morokei Blue
-Cubemap Patches:
-   * Ancient Nord
-   * Iron
-   * Orcish
-   * Faction
-   * Steel
+Orcish:
+   * Install
+Iron:
+   * Install
 Glass:
    * None
 Common Clothing Retexture:
@@ -15504,7 +15568,7 @@ The .esp files are merged into the SUP CR except for CBBE 3BA Vanilla Beasts.esp
 
 ## CBBE 3BA VOR WACCF and ACE Patches
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/110680) | Version: `1.4.5` | Author: `brokkamuky` | ![Core] ![Merged]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/110680) | Version: `1.4.6` | Author: `brokkamuky` | ![Core] ![Merged]
 Download: | Main Files - CBBE 3BA WACCF and ACE
 
 ![FOMOD]
@@ -15593,24 +15657,21 @@ Male:
 
 ## Stalhrim Refrozen Patch Hub
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/126838) | Version: `2.3.7` | Author: `Hishigami` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/126838) | Version: `2.4` | Author: `Hishigami` | ![Core]
 Download: | Main Files - Stalhrim Refrozen Patch Hub (3BA - BHUNP - HIMBO)
 
 ![FOMOD]
 ~~~
 Female - 3BA:
-   * 3BA Base
-   * Hands Redone
-Female - 3BA FSA:
-   * Don't install
+   * None
+Female - 3BA Hands Redone:
+   * Hands Redone only
 Female - BHUNP:
    * None
 Female - Stalhrim Bikini:
    * Don't install
 HIMBO Patches - Patch List:
    * None
-HIMBO Patches - FSA:
-   * Don't install
 ~~~
 
 ## Handy Crafting and Spells - Crafting Storage and Travel Enhancements
@@ -15793,7 +15854,7 @@ Download: | Main Files - Bryling's House Rework
 ## Drengin's Erikur's House Rework
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/82328) | Version: `3.0` | Author: `Drengin` | ![Visuals]
-Download: | Main Files - Erikur's House Rework
+Download: | Optional Files - Erikur's House rework for LotD
 
 ## Drengin's Proudspire Manor Rework
 
@@ -16064,13 +16125,13 @@ Download: | Main Files - Sabrecats of Skyrim
 
 ## Simplicity of Snow Sulfur Ash Moss
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/192910) | Version: `0.5.1` | Author: `wSkeever` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/192910) | Version: `0.6` | Author: `wSkeever` | ![Core]
 Download: | Main Files - Simplicity of Snow Sulfur Ash Moss
 
 ![FOMOD]
 ~~~
 Patches:
-   * None
+   * Beyond Skyrim: Bruma
 ~~~
 
 ## Simply Snowy Windhelm
@@ -16221,7 +16282,7 @@ Lux:
 
 ## Vanaheimr - Landscapes - AIO - Enhanced Rocks and Mountains Patch And Other Fixes
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/131170) | Version: `3.0.2` | Author: `ra2phoenix` | ![Core] ![Visuals] ![Merged]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/131170) | Version: `3.1` | Author: `ra2phoenix` | ![Core] ![Visuals] ![Merged]
 Download: | Main Files - ERM Patch and Fixes - FOMOD
 
 ![FOMOD]
@@ -16944,7 +17005,7 @@ Placeholder: The guide is using a pre-release version of Silent Horizons 2 NAT C
 
 ## Bodyslide and Outfit Studio
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/201) | Version: `6.1.0` | Author: `Ousnius and Caliente` | ![Core] |
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/201) | Version: `6.2.0` | Author: `Ousnius and Caliente` | ![Core] |
 Download: | Main Files - BodySlide and Outfit Studio - v5.9.1
 
 ![PostInstall]
@@ -17320,7 +17381,7 @@ Download: | Main Files - Northern Roads Patch Collection FOMOD
 If you are installing Project Arch, then you will get a special checkbox at the start of the FOMOD.
 Enable this and then allow autoselected on all tabs.
 
-Otherwise if installing Core or Adventures only:
+Otherwise if installing Core only:
 
 Main Patches:
    * Allow autoselected
@@ -17339,7 +17400,6 @@ Version Dependent Patches:
    * Unique Border Gates - Better DG Entrance: Unique Border Gates Fixes - Better DG Entrance
 Consistency Patches:
    * Allow autoselected. Any non-relevant patch sections will be overwritten by the CRs.
-     You can unselect any Landscape Fixes for Grass Mods patches in specific.
 Lux Via - bridges patch:
    * None
 Third-party Patches:
@@ -17348,14 +17408,14 @@ Third-party Patches:
 
 ![MergedLg]
 ~~~
-All of the .esp plugins are merged into SUP CR Resources, SUP Adventures Resources, or Project Arch.  The mesh edits remain.
+All of the .esp plugins are merged into SUP CR Resources or Project Arch.  The mesh edits remain.
 ~~~
 
 
 
 ## Object Categorization Framework - Some KID Patches
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/99726) | Version: `4.2.1` | Author: `monkeyangie` | ![Core]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/99726) | Version: `4.4` | Author: `monkeyangie` | ![Core]
 Download: | Main Files - OCF - Some KID Patches FOMOD
 
 ![FOMOD]
@@ -17623,7 +17683,7 @@ Replacement Plugins:
 
 
 
-Place Synthesis, Nemesis, and Bodyslide output here.
+Place Synthesis, Pandora, and Bodyslide output here.
 
 
 
@@ -17641,7 +17701,7 @@ Place xLODGEN, TexGen, and DynDOLOD output here.
 [cao]: https://img.shields.io/badge/CAO-important?style=flat-square
 [ck]: https://img.shields.io/badge/CK-important?style=flat-square
 [bsa]: https://img.shields.io/badge/BSA-critical?style=flat-square
-[nemesis]: https://img.shields.io/badge/Nemesis-important?style=flat-square
+[pandora]: https://img.shields.io/badge/Pandora-important?style=flat-square
 [visuals]: https://img.shields.io/badge/Visuals-informational?style=flat-square
 [fomod]: https://img.shields.io/badge/FOMOD%20Instructions-informational?style=for-the-badge
 [postinstall]: https://img.shields.io/badge/Post--Install%20Instructions-00B000?style=for-the-badge

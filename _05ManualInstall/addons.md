@@ -74,7 +74,7 @@ Delete SKSE/Plugins/PapyrusUtil.dll.
 
 ## Andrealletius' Jobs Overhaul
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/109363) | Version: `1.8.1` | Author: `AndrealletiusVIII` | ![CAO]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/109363) | Version: `1.8.2` | Author: `AndrealletiusVIII` | ![CAO]
 Download: | Main Files - AJO - Andrealletius Jobs Overhaul
 
 ![PostInstall]
@@ -272,7 +272,7 @@ Download: | Main Files - Speechcraft Randomization
 
 ## Stress and Fear - A Dynamic Sanity System
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/116522) | Version: `2.07` | Author: `jayserpa` | ![Optional] ![CAO]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/116522) | Version: `2.08` | Author: `jayserpa` | ![Optional] ![CAO]
 Download: | Main Files - Stress and Fear
 
 ![PostInstall]
@@ -282,7 +282,7 @@ Pack the mod with CAO.
 
 ## Stress and Fear - Tweaked
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/180865) | Version: `3.5` | Author: `Blackspine18859` | ![Optional]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/180865) | Version: `3.6` | Author: `Blackspine18859` | ![Optional]
 Download: | Main Files - Stress and Fear Tweaks
 
 ## Stress and Fear - CACO Patch
@@ -709,6 +709,8 @@ Download: | Main Files - Orc Exiles - The Cracked Tusk Keep
 ![MergedLg]
 ~~~
 Several patches from this page are merged into the SUP CRs.
+
+Manual cleaning: Delete WhiterunWorld edit from the esp (wild edit).
 ~~~
 
 ## Orc Strongholds - All In One
@@ -728,7 +730,7 @@ Several patches from this page are merged into the SUP CRs.
 
 ## Orc Strongholds - AIO - Patch Collection
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/160944) | Version: `1.4.3` | Author: `Alaxouche` | ![Merged] ![ESM]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/160944) | Version: `1.4.4` | Author: `Alaxouche` | ![Merged] ![ESM]
 Download: | Main Files - Orc Strongholds - AIO - Patches Collection
 
 ![FOMOD]

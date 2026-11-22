@@ -359,30 +359,11 @@ TGCotN Winterhold - SUT patch.esp
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/74699) | Version: `1.6.1` | Author: `WeldingManDE` | 
 Download: | Main Files - Simple Snow Improvements - The Great City of Winterhold
 
-
-## Optimized Cities of the North Meshes
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/85242) | Version: `2.1` | Author: `miliyx` | 
-Download: | Main Files - CotN Optimized Meshes
-
-![FOMOD]
-~~~
-Dawnstar:
-   * CotN Dawnstar
-Morthal:
-   * None
-Winterhold:
-   * None
-CotN Dawnstar - Patches:
-   * Simplicity of Snow
-~~~
-
-
-
 ## Winterhold Docks
 
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/100889) | Version: `1.2.1` | Author: `CarpeNihil` | ![ESM]
 Download: | Main Files - Winterhold Docks
+
 
 # C04. Addons - Project Arch - Markarth and Riften
 
@@ -588,7 +569,7 @@ Several patches from the patch collection on this page are merged into the Proje
 
 ## The City of Crossed Daggers - Riften Expansion
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/168629) | Version: `2.1` | Author: `Marijn` | ![ESM]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/168629) | Version: `2.2` | Author: `Marijn` | ![ESM]
 Download: | Main Files - The City of Crossed Daggers - Riften Expansion
 
 ## The City of Crossed Daggers - Riften Expansion - Patches and Addons
@@ -2084,7 +2065,7 @@ JKs CoW - OCW - WACCF Patch.esp
 
 ## JK's Guild HQ Interiors Patch Collection
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/61416) | Version: `1.29.1` | Author: `Janquel` | ![Merged]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/61416) | Version: `1.30` | Author: `Janquel` | ![Merged]
 Download: | Main Files - JKs Guild HQ Interiors Patch Collection
 
 ![FOMOD]
@@ -2138,7 +2119,7 @@ with the new npcs are disabled in our list.
 
 ## Meshes Optimization Project
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/160495) | Version: `1.5.7` | Author: `ItzIvy` | ![BSA]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/160495) | Version: `1.5.8` | Author: `ItzIvy` | ![BSA]
 Download: | Main Files - Meshes Optimization Project
 
 ![FOMOD]

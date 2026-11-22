@@ -18,6 +18,102 @@ description: Changelog and Version History
 </details>
 
 
+# 1.6.1 - 2026-11-22
+
+Safe-save from 1.6.0.
+
+![Added]
+~~~
+Core - Auto Skeleton Patch - Universal Behavior Runtime
+Core - Decal Depth Fix
+Core - Skyrim Runtime Extended
+Core - Standing Stealth
+Core - Variadic Collision Dynamics
+Core - Variadic Collision Dynamics - Resources
+Core - Solstheim Paper Map for FWMF
+Core - Pandora Behaviour Engine Plus
+Core - Precision - Attack Collision Fixes
+Core - TK Dodge Animation Pandora Patch
+
+Adventures - Stony AF Markarth and Dwemer Ruins - Addons
+~~~
+
+![Removed]
+~~~
+Core - Dynamic Collision Adjustment
+Core - Knotwork Quest Journal Overhaul Patch
+Core - Solstheim Map for FWMF
+Core - Solstheim Fantasy Paper Map for FWMF
+Core - Project New Reign - Nemesis
+Core - Project New Reign - Nemesis - PCEA
+Core - Project New Reign - Nemesis - Creature Behavior Compatibility
+
+Arch - Optimized Cities of the North Meshes
+~~~
+
+![Updated]
+~~~
+Prerequisites - DynDOLOD updated to Alpha-221.
+Core - FLICK updated to 1.8.2.
+Core - PGLite updated to 2.4.1.
+Core - Baked Goods updated to 1.7.
+Core - Glow Be Gone Redone NG updated to 1.6.1.
+Core - No Grass In Objects updated to 2.1.2.
+Core - Persistent Favorites updated to 1.0.8.
+Core - powerofthree's Tweaks updated to 1.18.0.
+Core - Racemenu Enhancer updated to 2.3.1.
+Core - Show Player In Inventory updated to 3.0.5.
+Core - The Dragonborn's Bestiary updated to 1.6.
+Core - moreHUD reverted to 5.4.5.0.
+Core - Knotwork updated to 2.2.0.
+Core - Flat World Map Framework updated to 1.9.992.
+Core - Duncan's Paper Maps for FWMF updated to 1.8.4.
+Core - EasierRider's Dungeon Pack updated to 1.6.2.
+Core - Outlaws Refuge Base Object Swapper updated to 1.3.
+Core - Delayed Burial Plus Plus updated to 1.13.1.
+Core - The Heart of Dibella Quest Expansion updated to 1.11.
+Core - Missives Blacklist Expanded updated to 1.4.0.
+Core - Missives Boards Redone updated to 1.2.6.
+Core - Heavy Armory updated to 6.4.2.
+Core - DynDOLOD Resources updated to Alpha-60.
+Core - Praedy's Staves AIO - LOTD version install moved here
+Core - Natural Waterfalls updated to 3.9.
+Core - Lucien Moon and Star Patch moved here
+Core - Financebros updated to 1.0.1.
+Core - The Younglings Patches updated to 2.13.
+Core - HorsePower updated to 1.3.2, Pandora Cache download added
+Core - SkyParkour updated to 3.6.8, Pandora Cache download added
+Core - Swimming Extensions Pandora Cache download added
+Core - Disable Turn Animation updated to 3.3.0.
+Core - NPC Animation Remix updated to 2.5.2.
+Core - Bandit Lines Expansion - Dark Elf Voices optional file added
+Core - NPC Spell Variance updated to 2.7.7.
+Core - CBBE 3BA Vanilla Outfits Redone updated to 6.0.4.
+Core - CBBE 3BA VOR WACCF and ACE Patches updated to 1.4.6.
+Core - Stalhrim Refrozen Patch Hub updated to 2.4.
+Core - Erikur's House Rework - changed to LOTD version
+Core - Simplicity of Snow Sulfur Ash Moss updated to 0.6.
+Core - Vanaheimr AIO ERM Patch updated to 3.1.
+Core - Bodyslide and Outfit Studio updated to 6.2.0.
+Core - Object Categorization Framework Some KID Patches updated to 4.4.
+Core - All Nemesis instructions changed to Pandora
+
+Addons - Andrealletius' Jobs Overhaul updated to 1.8.2.
+Addons - Stress and Fear updated to 2.08.
+Addons - Stress and Fear Tweaked updated to 3.6.
+Addons - Orc Strongholds Patch Collection updated to 1.4.4.
+
+Adventures - Install Changes section removed (moved to Core)
+Adventures - Beyond Reach Default Face NPCs Fixed updated to 1.25.1.
+Adventures - Midnight Sun updated to 2.15.
+Adventures - The Frozen Heart updated to 0.13.
+
+Arch - The City of Crossed Daggers updated to 2.2.
+Arch - JK's Guild HQ Interiors Patch Collection updated to 1.30.
+Arch - Meshes Optimization Project updated to 1.5.8.
+~~~
+
+
 # 1.6.0 - 2026-11-11
 
 Not save safe.
@@ -28,7 +124,7 @@ Core - PGLite
 Core - XPMF - Extended Projected Materials Framework
 Core - Auto Output Switch - Redux
 Core - Baked Goods - Skyrim Engine Fixes
-Core - DIalogue Movement Enabler
+Core - Dialogue Movement Enabler
 Core - Inventory Interface Information Injector Improved
 Core - LoadAccel - Faster Data Load
 Core - Remember Lockpick Angle - Updated
@@ -64,7 +160,7 @@ Core - Financebros - Thieves Guild NPC Replacers
 Core - Granite Hill - Familiar Faces
 Core - Swimming Extension - Swimming Overhaul (Svimex)
 Core - 1st Person Equip Pitch Fix
-Core - Vanargannd Animations II - Sword Power Attacks
+Core - Vanargand Animations II - Sword Power Attacks
 Core - Faster Mining Animation (OAR)
 Core - Improved Innkeepers - Improved Dialogue
 Core - Audugan - Integrated All-Maker Stones of Skyrim

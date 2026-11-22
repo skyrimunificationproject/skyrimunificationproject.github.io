@@ -46,12 +46,7 @@ Plugin |
 AHZBetterDGEntranceSE.esp |
 Black Briar Banners.esp |
 BPUFXelzazFollower.esp |
-EasierRidersDungeonPackSSE.esp |
-Flow-TG00.esp |
-Flow-TG01.esp |
-Flow-TG02.esp |
-Flow-TG03.esp |
-Flow-TF04.esp |
+Flow-TG.esp |
 HearthfireMultiKid.esp |
 HLIORemi.esp |
 Inigo.esp |
@@ -78,7 +73,6 @@ Butterflies.esp |
 BUVARP SE RE.esp |
 Cidhna Mine Expanded.esp | 
 DawnguardArsenal.esp | 
-EasierRidersDungeonPackSSE.esp | 
 Environs - Greenwood Shack.esp | 
 Environs - Tundra Farmhouse.esp | 
 Environs - Whiterun Watchtower.esp | 
@@ -314,8 +308,19 @@ Also prioritize hdt_amuF (_gem_ where present), AVE, and WACCF.
 
 Click OK. After it completes processing, close out of Bodyslide and create a new mod with the newly created body meshes with the name `Bodyslide Output - Female`.
 
+# Pandora
 
-# Nemesis
+Create a new mod in Mod Organizer named `Pandora Output`.
+
+Add mods\Pandora Behavior Engine Plus\Pandora Behavior Engine+.exe to Executables in MO2. Do not set a 'create in mod instead of override' path.
+
+Run Pandora.
+
+On first run, click settings on the left side. Set Skyrim Data to the SUP Stock Game folder and Output Folder to the Pandora Output mod folder.
+
+Select all patches except for Draugr Dagger Animation and TK Dodge RE / Ultimate Combat and click run.
+
+# Nemesis (old)
 
 Navigate to mods\Project New Reign - Nemesis\Nemesis_Engine, right-click Nemesis Unlimited Behavior Engine.exe, click Properties.
 Under the Compatibility tab, select Run this program in compatibility mode for -> Windows 7.

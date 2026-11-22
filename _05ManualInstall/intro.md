@@ -105,9 +105,9 @@ Instructions on files to move or delete *within the mod* after installing into M
 
 ---
 
-![Nemesis]
+![Pandora]
 
-These mods install files that will be utilized during the Nemesis portion of Final Steps.
+These mods install files that will be utilized during the Pandora portion of Final Steps.
 
 ---
 
@@ -344,7 +344,7 @@ Copy the files from the zip to the above Mod Organizer 2 folder you created's \p
 
 ## FOMOD Plus
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/141001) | Version: `1.20.1` | Author: `aglowinthefield` | ![Core]
+[![mod]](https://www.nexusmods.com/site/mods/2088) | Version: `1.20.1` | Author: `aglowinthefield` | ![Core]
 Download: | Main Files - FOMOD Plus for MO2 2.5.2
 
 ![PostInstall]
@@ -391,8 +391,6 @@ Overwrite Steam AppId: 1946180
 Title: Synthesis
 Binary: (Synthesis location)\Synthesis.exe
 
-Title: EasyNPC
-Binary: (EasyNPC location)\EasyNPC.exe
 
 You will set up xLODGEN, TexGen, DynDOLOD, Nemesis, BodySlide shortcuts in this same window as instructed to later in the guide.
 
@@ -503,7 +501,7 @@ Add the following to the arguments field:
 
 ## DynDOLOD Standalone
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/68518) | Version: `Alpha-218` | Author: `Sheson` | ![Core] |
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/68518) | Version: `Alpha-221` | Author: `Sheson` | ![Core] |
 Download: | Miscellaneous Files - DynDOLOD 3.00
 
 ![PostInstall]
@@ -534,7 +532,7 @@ Manually extract d3dcompiler_46e.dll and d3d11.dll into your
 [cao]: https://img.shields.io/badge/CAO-important?style=for-the-badge
 [ck]: https://img.shields.io/badge/CK-important?style=for-the-badge
 [bsa]: https://img.shields.io/badge/BSA-critical?style=for-the-badge
-[nemesis]: https://img.shields.io/badge/Nemesis-important?style=flat-square
+[pandora]: https://img.shields.io/badge/Pandora-important?style=flat-square
 [visuals]: https://img.shields.io/badge/Visuals-informational?style=flat-square
 [visualsLg]: https://img.shields.io/badge/Visuals-informational?style=for-the-badge
 [fomod]: https://img.shields.io/badge/FOMOD%20Instructions-informational?style=for-the-badge

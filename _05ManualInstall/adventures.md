@@ -26,47 +26,6 @@ If you want to install "Survival" or "Followers" addons, please do so before thi
 
 # B01. Addons - Adventures - Install Changes
 
-## Erikur's House Rework [Addons - Adventures]
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/82328) | Version: `3.0` | Author: `Drengin` | ![Core]
-Download: | Optional Files - Erikur's House rework for LotD
-
-## Lucien - Patches [Addons - Adventures]
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/20035) | Version: `1.6.3` | Author: `Joseph Russell` | ![Core] 
-Download: | Optional Files - Lucien - Moon and Star Patch
-
-## Praedy's Staves AIO [Addons - Adventures]
-
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/65481) | Version: `1.3` | Author: `PraedythXVI` | ![Core] ![Visuals] 
-Download: | Main Files - Staves AIO 2K
-
-![FOMOD]
-~~~
-- LotdOrVanilla
-   * Lotd
-- DragonPriestStaffBase
-   * WithGemsOp2
-- StaffEnchanter
-   * Enchanted + gems
-- AlterationStaffOptions - MagelightStaff
-   * Option1
-- StaffOfMagnusOptions
-   * BlueCrystal
-- Patches
-   * None
-- CC
-   * None
-- Extras
-   * None
-~~~
-
-![PostInstall]
-~~~
-Delete Praedy's StavesAIOLotd.esp.
-Delete textures/praedythxvi/Staves/AetherialStaff/.
-~~~
-
 
 # B02. Addons - Adventures - New Lands and Quests
 
@@ -77,7 +36,7 @@ Download: | Main Files - Beyond Reach 4.8
 
 ## Beyond Reach - Default Face NPCs Fixed
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/54515) | Version: `1.25` | Author: `AndrealletiusVIII`
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/54515) | Version: `1.25.1` | Author: `AndrealletiusVIII`
 Download: | Main Files - DFNF - Default Face NPCs Fixed FOMOD
 
 ![FOMOD]
@@ -850,7 +809,7 @@ Pack the mod with CAO.
 
 ## Midnight Sun
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/163295) | Version: `2.13` | Author: `Kittytail` | ![QAC]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/163295) | Version: `2.15` | Author: `Kittytail` | ![QAC]
 Download: | Main Files - Midnight Sun
 | Misc Files - Midnight Sun - Update
 
@@ -937,7 +896,7 @@ Download: | Main Files - The Forgotten City
 
 ## The Frozen Heart
 
-[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/159911) | Version: `0.12` | Author: `wSkeever and Kreiste` | ![CAO]
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/159911) | Version: `0.13` | Author: `wSkeever and Kreiste` | ![CAO]
 Download: | Main Files - The Frozen Heart - Main File
 
 ![FOMOD]
@@ -2269,6 +2228,10 @@ Download: | Main Files - Snazzy Skyrim Unique Treasures
 [![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/113152) | Version: `1.8` | Author: `Xtudo` | ![Visuals]
 Download: | Optional Files - 3D Coin Piles - SE by Xtudo - LOTD - JS - SMIM
 
+## Stony AF Markarth and Dwemer Ruins - Addons
+
+[![mod]](https://www.nexusmods.com/skyrimspecialedition/mods/68815) | Version: `2.2` | Author: `AgentW` | ![Visuals]
+Download: | Optional Files - Stony AF Markarth - Addons - 2K
 
 # Z02. Conflict Resolution
 
