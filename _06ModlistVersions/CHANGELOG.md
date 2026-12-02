@@ -20,7 +20,7 @@ description: Changelog and Version History
 
 # 1.6.1 - 2026-11-22
 
-Safe-save from 1.6.0.
+Save-safe from 1.6.0 only.
 
 ![Added]
 ~~~
